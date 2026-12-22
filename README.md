@@ -2,7 +2,7 @@
 
 Oracle APEX Dynamic Action plug-in to generate a QR code with a logo/image in the center, based on the open source [qr-code-styling](https://github.com/kozakdenys/qr-code-styling) library.
 
-![QR Code With Logo preview](screenshot.png)
+![QR Code With Logo preview](screenshoot.png)
 
 | | |
 | --- | --- |
