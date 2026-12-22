@@ -2,6 +2,8 @@
 
 Oracle APEX Dynamic Action plug-in to generate a QR code with a logo/image in the center, based on the open source [qr-code-styling](https://github.com/kozakdenys/qr-code-styling) library.
 
+![QR Code With Logo preview](screenshot.png)
+
 | | |
 | --- | --- |
 | Type | Dynamic Action plug-in |
@@ -14,7 +16,7 @@ Oracle APEX Dynamic Action plug-in to generate a QR code with a logo/image in th
 
 1. Download the plug-in SQL file for your APEX version from this repository:
    - APEX 21.x: `dynamic_action_plugin_azmil_awaludin_qr_logo_apex21.1.sql` (exported from APEX 21.1)
-   - APEX 24.2: `dynamic_action_plugin_azmil_awaludin_qr_logo.sql` (exported from APEX 24.2)
+   - APEX 24.2: `dynamic_action_plugin_azmil_awaludin_qr_logo_apex24.2.sql` (exported from APEX 24.2)
 2. In App Builder, open your application and go to **Shared Components > Plug-ins**.
 3. Click **Import**, choose the SQL file, and complete the import wizard.
 
