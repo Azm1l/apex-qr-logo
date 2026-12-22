@@ -7,7 +7,7 @@ Oracle APEX Dynamic Action plug-in to generate a QR code with a logo/image in th
 | Type | Dynamic Action plug-in |
 | Internal name | `AZMIL.AWALUDIN.QR.LOGO` |
 | Version | 1.0 |
-| Exported from | Oracle APEX 24.2 |
+| Built for | Oracle APEX 21.1 (current SQL file re-exported from APEX 24.2) |
 | License | MIT |
 
 ## Installation
