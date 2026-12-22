@@ -24,7 +24,7 @@
         "apex": {
             "plugin": {
                 "internalName": "AZMIL.AWALUDIN.QR.LOGO",
-                "previewImage": "https://github.com/Azm1l/apex-qr-logo/raw/master/screenshoot.png",
+                "previewImage": "https://raw.githubusercontent.com/Azm1l/apex-qr-logo/master/screenshoot.png",
                 "type": "dynamic action"
             },
             "versions": [
