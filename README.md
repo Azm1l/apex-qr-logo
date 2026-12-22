@@ -1,45 +1,51 @@
+# QR Code With Logo
 
-# Apex QR Logo
+Oracle APEX Dynamic Action plug-in to generate a QR code with a logo/image in the center, based on the open source [qr-code-styling](https://github.com/kozakdenys/qr-code-styling) library.
 
-Plugin to generate QR Code With Image in Oracle Apex
-
+| | |
+| --- | --- |
+| Type | Dynamic Action plug-in |
+| Internal name | `AZMIL.AWALUDIN.QR.LOGO` |
+| Version | 1.0 |
+| Exported from | Oracle APEX 24.2 |
+| License | MIT |
 
 ## Installation
 
-Import this plugin into your apps
+1. Download `dynamic_action_plugin_azmil_awaludin_qr_logo.sql` from this repository.
+2. In App Builder, open your application and go to **Shared Components > Plug-ins**.
+3. Click **Import**, choose the SQL file, and complete the import wizard.
 
-    
-## Usage/Examples
+## Usage
 
-Create button or link in your region and add this plugin in dyanmic action.
+1. Create a Static Content region where the QR code should be displayed, and give it a **Static ID**, for example `canvas`:
 
-This plugin have 5 attribute.
+   ```html
+   <center>
+     <div id="canvas"></div>
+   </center>
+   ```
 
-width  : to set your widht QR Code.
+2. Create a Dynamic Action, for example on page load or on a button click.
+3. Add a True Action and select **QR Code With Logo [Plug-in]**.
+4. Fill in the plug-in attributes:
 
-height : to set your height QR Code.
+   | Attribute | Description |
+   | --- | --- |
+   | Width | Width of the QR code in pixels (default `300`). |
+   | Height | Height of the QR code in pixels (default `300`). |
+   | Data | Page item whose value is converted into the QR code. |
+   | Image | URL of the logo/image shown in the center of the QR code. |
+   | Region ID | Static ID of the region/element where the QR code is rendered, for example `canvas`. |
 
-data : choose page item to convert the value into QR.
+The QR code is generated as SVG with error correction level `H`, so the logo in the center does not break scanning.
 
-image : this url your image/logo.
-
-region id : is static id your region or id in html
-
-example create region static html and type
-```html
-  <center>
-    <div id="canvas">
-    </div>
-  </center>
-```
-
-in your region source
-
-
-
-
+> **Note:** The logo image is loaded with `crossOrigin="anonymous"`. If the image is hosted on another domain, that server must allow cross-origin requests (CORS), otherwise the logo will not appear. Hosting the logo in your APEX application files avoids this issue.
 
 ## Credit
 
-Based on the open source library [qr-code-styling](https://github.com/kozakdenys/qr-code-styling)
+Based on the open source library [qr-code-styling](https://github.com/kozakdenys/qr-code-styling) by Denys Kozak.
 
+## License
+
+MIT

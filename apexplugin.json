@@ -1,0 +1,45 @@
+{
+    "author": {
+        "name": "Azmil Awaludin"
+    },
+    "bugs": {
+        "url": "https://github.com/Azm1l/apex-qr-logo/issues"
+    },
+    "commercial": "No",
+    "commercially_supported": "No",
+    "description": "Dynamic Action plug-in to generate a QR code with a logo/image in the center, based on the open source qr-code-styling library. Configure the width, height, page item containing the data, logo image URL, and the static ID of the region where the QR code is rendered.",
+    "homepage": "https://github.com/Azm1l/apex-qr-logo",
+    "keywords": [
+        "oracle",
+        "apex",
+        "plugin",
+        "dynamic action",
+        "qr code",
+        "qr",
+        "logo"
+    ],
+    "license": "MIT",
+    "name": "QR Code With Logo",
+    "oracle": {
+        "apex": {
+            "plugin": {
+                "internalName": "AZMIL.AWALUDIN.QR.LOGO",
+                "previewImage": "https://github.com/Azm1l/apex-qr-logo/raw/master/screenshot.png",
+                "type": "dynamic action"
+            },
+            "versions": [
+                "24.2"
+            ]
+        },
+        "versions": [
+            "19c",
+            "21c",
+            "23ai"
+        ]
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Azm1l/apex-qr-logo.git"
+    },
+    "version": "1.0"
+}
